@@ -50,18 +50,18 @@
     "reactive-vscode": "^1.0.2"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/vscode": "^1.146.0",
     "@vscode/vsce": "^4.1.1",
     "bumpp": "^12.3.0",
     "husky": "^9.1.7",
     "nano-staged": "^1.0.2",
     "npm-run-all2": "^9.1.0",
-    "oxfmt": "^0.79.0",
-    "oxlint": "^1.94.0",
-    "tsdown": "^0.23.7",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
+    "tsdown": "^0.23.9",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.1",
+    "vitest": "^5.1.2",
     "vscode-ext-gen": "^1.6.0"
   },
   "nano-staged": {
@@ -302,7 +302,7 @@
   "icon": "./res/logo.png",
   "preview": true,
   "engines": {
-    "vscode": "^1.147.0"
+    "vscode": "^1.149.1"
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.28.0"
 }
